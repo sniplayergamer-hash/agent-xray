@@ -5,8 +5,16 @@ export function estimateTokens(text) {
   return Math.max(1, Math.round((words * 1.3 + chars) / 2));
 }
 
+export function stripHiddenInlineHtml(html) {
+  return String(html || "")
+    .replace(/<([a-z0-9-]+)[^>]*\bhidden\b[^>]*>[\s\S]*?<\/\1>/gi, "")
+    .replace(/<([a-z0-9-]+)[^>]*style=["'][^"']*(?:display\s*:\s*none|visibility\s*:\s*hidden|opacity\s*:\s*0(?:\.0+)?\b|font-size\s*:\s*0(?:px|em|rem)?\b)[^"']*["'][^>]*>[\s\S]*?<\/\1>/gi, "")
+    .replace(/[\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF]/g, "")
+    .replace(/[\u{E0000}-\u{E007F}]/gu, "");
+}
+
 export function htmlToCleanMarkdown(html, sourceUrl = "") {
-  let text = String(html || "");
+  let text = stripHiddenInlineHtml(html);
   text = text
     .replace(/<script[\s\S]*?<\/script>/gi, "")
     .replace(/<style[\s\S]*?<\/style>/gi, "")
