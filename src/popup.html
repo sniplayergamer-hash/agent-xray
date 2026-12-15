@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>agent-xray</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>agent-xray</h1>
+    <span class="badge">100% Local</span>
+  </header>
+  <section id="status">Inspecting active tab...</section>
+  <section id="llms-section">
+    <h2>llms.txt &amp; AI Bots</h2>
+    <div id="llms-badges"></div>
+    <div id="bot-grid"></div>
+  </section>
+  <section id="injection-section">
+    <h2>Prompt-Injection Radar</h2>
+    <ul id="findings"></ul>
+  </section>
+  <footer>
+    <button id="copy-md">Copy Clean Markdown</button>
+  </footer>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

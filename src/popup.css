@@ -1,0 +1,30 @@
+body {
+  width: 340px;
+  margin: 0;
+  padding: 12px;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #0f1117;
+  color: #e6edf3;
+  font-size: 13px;
+}
+header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+h1 { font-size: 15px; margin: 0; }
+h2 { font-size: 12px; color: #8b949e; text-transform: uppercase; margin: 10px 0 6px; }
+.badge { background: #1f6feb33; color: #58a6ff; padding: 2px 8px; border-radius: 999px; font-size: 11px; }
+.pill { display: inline-block; padding: 2px 7px; border-radius: 6px; margin: 2px; font-size: 11px; background: #21262d; }
+.pill.ok { background: #23863633; color: #3fb950; }
+.pill.warn { background: #da363333; color: #f85149; }
+ul { list-style: none; padding: 0; margin: 0; max-height: 120px; overflow-y: auto; }
+li { padding: 6px; margin-bottom: 4px; background: #161b22; border-left: 3px solid #f85149; border-radius: 4px; }
+button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 6px;
+  background: #238636;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+button:hover { background: #2ea043; }

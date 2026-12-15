@@ -1,0 +1,14 @@
+# agent-xray
+
+> Local-first Manifest V3 Chrome/Firefox extension to inspect llms.txt, AI bot robots.txt rules, hidden prompt-injection traps, and copy clean token-counted Markdown.
+
+## Core Documentation
+
+- [README](README.md): 1-minute unpacked install, permissions breakdown, and zero-telemetry guarantee.
+- [Manifest](manifest.json): Minimal Manifest V3 permissions (activeTab, scripting, clipboardWrite).
+- [Injection Rules](src/lib/injection-rules.mjs): Deterministic hidden DOM and prompt-injection detectors.
+
+## Optional
+
+- [Tests](test/agent-xray.test.mjs): Unit tests for prompt-injection rules, robots.txt AI-bot parser, and HTML-to-Markdown conversion.
+- [License](LICENSE): MIT license.

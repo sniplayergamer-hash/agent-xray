@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "agent-xray",
+  "version": "1.0.0",
+  "description": "Inspect llms.txt, AI bot rules, hidden prompt-injection traps, and copy clean token-counted Markdown. 100% local, zero telemetry.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "clipboardWrite"
+  ],
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "agent-xray",
+    "default_popup": "src/popup.html"
+  }
+}
